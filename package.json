@@ -1,0 +1,29 @@
+{
+  "name": "ch347",
+  "version": "0.1.0",
+  "description": "CH347 WebUSB library for I2C, SPI, JTAG, etc.",
+  "main": "index.js",
+  "scripts": {
+    "test": "eslint lib bin",
+    "build": "node ./bin/build.js -v",
+    "watch": "node ./bin/watch.js -v -r bin/build.js lib/ package.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AI6YP/CH347.git"
+  },
+  "author": "Aliaksei Chapyzhenka",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/AI6YP/CH347/issues"
+  },
+  "homepage": "https://github.com/AI6YP/CH347#readme",
+  "devDependencies": {
+    "@drom/eslint-config": "^1.0.0",
+    "browserify": "^17.0.1",
+    "chokidar": "5.0.0",
+    "commander": "14.0.2",
+    "eslint": "^9.39.2",
+    "onml": "^2.1.0"
+  }
+}
