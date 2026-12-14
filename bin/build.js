@@ -27,7 +27,7 @@ const runBrowserify = (files, opts) =>
 const build = async () => {
   await fs.promises.mkdir('./app', {recursive: true});
   fs.promises.writeFile('./app/main.js', (await runBrowserify('./lib/main.js')));
-  console.log('done');
+  console.log('done'); // eslint-disable-line no-console
 };
 
 build();
